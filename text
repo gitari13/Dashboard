@@ -1,0 +1,17 @@
+import Home from './components/Home';
+import Department from './pages/Department';
+import Courses from './pages/Courses';
+import Unit from './pages/Unit';
+import Faculty from './pages/Faculty';
+import Settings from './pages/Settings';
+
+
+
+   <>
+    <Home />
+    <Department />
+    <Courses />
+    <Unit />
+    <Faculty />
+    <Settings />
+    </>
